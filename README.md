@@ -102,28 +102,5 @@ Data Analytics Dashboard
 Mobile Application Support
 Advanced Reporting Features
 Data Visualization Integration
-Folder Structure
-Student-Management-System/
-│
-├── dashboard.py
-├── login.py
-├── attendance.py
-├── fees.py
-├── reports.py
-├── notifications.py
-├── settings.py
-├── search.py
-│
-├── database/
-│   └── student.db
-│
-├── screenshots/
-│   ├── login.png
-│   ├── dashboard.png
-│   ├── attendance.png
-│   ├── fees.png
-│   └── reports.png
-│
-├── requirements.txt
-│
+
 └── README.md
